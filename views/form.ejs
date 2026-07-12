@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create new blogs</title>
+    <style>
+        body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        }
+
+        .form-container {
+            width: 350px;
+            margin: 60px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .form-container input,
+        .form-container textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .form-container textarea {
+            resize: none;
+        }
+
+        .form-container button {
+            width: 100%;
+            padding: 10px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .form-container button:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body>
+   <form action="/blogs" method="post" class="form-container">
+
+    <h2>Create Blog</h2>
+
+    <input 
+        type="text" 
+        name="username" 
+        placeholder="Enter username" 
+        required
+    >
+
+    <textarea 
+        name="content" 
+        placeholder="Write your blog here..." 
+        rows="6"
+        required
+    ></textarea>
+
+    <input 
+        type="text" 
+        name="date" 
+        placeholder="Enter date (DD/MM/YYYY)" 
+        required
+    >
+
+    <button type="submit">Post Blog</button>
+
+</form>
+    
+</body>
+</html>
