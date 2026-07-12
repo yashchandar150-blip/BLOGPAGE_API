@@ -20,7 +20,7 @@ app.listen(port,()=>{
 let blogs=[
     {
         id:uuidv4(),
-        username:"YASH CHANDAR",
+        username:"YASH Chavan",
         Followers : 482,
         Following : 120,
         content :"Hello I am YASH, this is my first blog, I am learning web development and I AM ENJOYIG it",
@@ -28,10 +28,10 @@ let blogs=[
     },
     {
         id:uuidv4(),
-        username:"Aditi CHANDAR",
+        username:"Aditya Pawar",
         Followers:670,
         Following:321,
-        content:"Heyy,I'm aditi I love cooking new dishes!!",
+        content:"Heyy,I'm aditya I love cooking new dishes!!",
         date: "22/12/2024"
     }
     
@@ -39,7 +39,7 @@ let blogs=[
 
 app.get("/",(req,res)=>{
     console.log("reuqest is working ");
-    res.send("Yes request is working ");
+    res.render("welcome.ejs");
 });
 
 app.get("/blogs",(req,res)=>{
