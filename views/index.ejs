@@ -1,44 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Simple Blog</title>
     <link rel="stylesheet" href="/style.css">
 </head>
+
 <body>
 
     <h1>Blog Page</h1>
 
     <hr>
-    <%for(blog of blogs){%>
+
+    <% for (blog of blogs) { %>
+
         <h2>ID: <%= blog.id %></h2>
+
         <h2>Username: <%= blog.username %></h2>
+
         <p>Followers: <%= blog.Followers %></p>
+
         <p>Following: <%= blog.Following %></p>
-    <p>
-        <%= blog.content %>
-    </p>
 
-    <p>DATE: <%= blog.date %></p>
-    <a href="http://localhost:8080/blogs/<%= blog.id %>"> See in details</a>
-    <br>
+        <p>
+            <%= blog.content %>
+        </p>
 
-    <a href="http://localhost:8080/blogs/<%= blog.id %>/edit"> Edit your Blogs</a>
-     <form action="/blogs/<%= blog.id %>?_method=DELETE" method="POST">
-        <button>Delete Blog</button>
-     </form>
-    
+        <p>DATE: <%= blog.date %></p>
 
-    <hr>
+        <a href="/blogs/<%= blog.id %>">
+            See in details
+        </a>
 
-    
+        <br>
 
+        <a href="/blogs/<%= blog.id %>/edit">
+            Edit your Blogs
+        </a>
 
-    <%}%>
-    <a href="http://localhost:8080/blogs/new">Add your blog</a>
+        <form action="/blogs/<%= blog.id %>?_method=DELETE" method="POST">
+            <button type="submit">Delete Blog</button>
+        </form>
 
-   
-    
+        <hr>
+
+    <% } %>
+
+    <a href="/blogs/new">
+        Add your blog
+    </a>
 
 </body>
+
 </html>
